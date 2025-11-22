@@ -1,0 +1,58 @@
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    color: #0b1d51; /* Navy Blue */
+    margin: 0;
+    padding: 0;
+}
+
+/* Header styling */
+header {
+    background-color: #0b1d51;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Section headings */
+h2 {
+    color: #0b1d51;
+}
+
+/* Forms styling */
+form {
+    background-color: white;
+    padding: 15px;
+    margin: 20px auto;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #aaa;
+}
+
+/* Input fields styling */
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Submit button styling */
+input[type="submit"] {
+    background-color: #0b1d51;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+input[type="submit"]:hover {
+    background-color: #15387f;
+}
+
+/* Center the section */
+section {
+    text-align: center;
+}

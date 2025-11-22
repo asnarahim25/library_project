@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Author List</title>
+</head>
+<body>
+    <h2>Author List</h2>
+    <ul>
+        {% for a in authors %}
+            <li>{{ a.name }} - {{ a.email }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/admin-home/">Back</a>
+</body>
+</html>

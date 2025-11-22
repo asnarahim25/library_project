@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Borrowed Books</title>
+</head>
+<body>
+    <h2>All Borrowed Books</h2>
+
+    <ul>
+        {% for b in borrows %}
+            <li>{{ b.name }} borrowed "{{ b.book.title }}" on {{ b.borrowed_date }} (Return by {{ b.return_date }})</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/admin-home/">Back to Admin Dashboard</a>
+</body>
+</html>

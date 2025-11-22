@@ -1,0 +1,20 @@
+<h2>Add Book</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    Title: <input name="title" type="text"><br><br>
+
+    Author:
+    <select name="author">
+        {% for a in authors %}
+            <option value="{{ a.id }}">{{ a.name }}</option>
+        {% endfor %}
+    </select><br><br>
+
+    Published Date: <input type="date" name="published_date"><br><br>
+    Available Copies: <input type="number" name="available_copies"><br><br>
+
+    <button type="submit">Add Book</button>
+</form>
+
+<a href="/admin-home/">Back</a>

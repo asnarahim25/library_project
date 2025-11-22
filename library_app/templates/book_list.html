@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book List</title>
+</head>
+<body>
+    <h2>Book List</h2>
+    <ul>
+        {% for b in books %}
+            <li>{{ b.title }} - {{ b.author.name }} ({{ b.available_copies }} copies)</li>
+        {% endfor %}
+    </ul>
+    <a href="/admin-home/">Back</a>
+</body>
+</html>
